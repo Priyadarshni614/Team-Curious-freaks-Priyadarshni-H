@@ -3,6 +3,7 @@ const cors = require("cors");
 const dotenv = require("dotenv");
 const helmet = require("helmet");
 const morgan = require("morgan");
+const evidenceRoutes = require("./routes/evidenceRoutes");
 
 // Load Environment Variables
 dotenv.config();
@@ -34,6 +35,7 @@ app.use(morgan("dev"));
 
 // ===================================
 // API Routes
+app.use("/api/evidence", evidenceRoutes);
 // ===================================
 
 // Authentication Routes
